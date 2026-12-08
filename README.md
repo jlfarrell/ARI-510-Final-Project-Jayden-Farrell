@@ -30,7 +30,7 @@ The final model was selected to test draft revisions on synthetic development da
 The app runs through server.py, local_app.py and reply_predictor.py. The encoder loader is in coverage_model.py. Fitted parameters are in results/. The executed notebook records training, predictions and errors. Original labeled splits and attribution are in data/. Synthetic drafts are in synthetic_coverage.csv and the notebook.
 
 ## Contributions
-Jayden Farrell hosted the competition, directed model development, tested the demo and evaluated its usefulness. Classmates supplied annotations and competition entries. Chaima Zaghouani's TF-IDF settings informed the first prototype. The final system uses the sentence-transformers MiniLM encoder. ChatGPT/Codex assisted with planning, coding, synthetic cases, analysis and documentation.
+Jayden Farrell hosted the competition, directed model development, tested the demo and evaluated its usefulness. Classmates supplied annotations and competition entries. Chaima Zaghouani's TF-IDF settings informed the first prototype. The final system uses the sentence-transformers MiniLM encoder.
 
 ## Limitations
 The model correctly identified 37 of 40 incomplete replies but only 4 of 20 complete replies in a fresh synthetic evaluation. Some real labels were disputed. On the heater-breaker question, 21 of 23 runs missed the reference label and usable human votes split 2–2. Use this as a classroom prototype. It cannot establish whether a repair is safe or technically correct.
