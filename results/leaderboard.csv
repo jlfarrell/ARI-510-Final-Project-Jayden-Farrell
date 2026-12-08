@@ -1,0 +1,27 @@
+﻿submission_id,participant,run,approach,correct,total,accuracy,macro_f1,source,public_f1,private_f1
+58843853,Khurram Shafique,run2,Separate MPNet embeddings and MLP,7,8,0.875,0.873016,0003 Khurram Shafique Blue Cart/58843853_Pub_0_73333_Priv_1_00000_run2_mpnet_mlp.csv,0.73333,1.0
+58355004,Chaima Zaghouani,experiment2,MiniLM embeddings and class-weighted MLP,7,8,0.875,0.854545,0001 Solo1 Chaima Zaghouani/58355004_Pub_0_73333_Priv_1_00000_Solo1_Chaima_Zaghouani_MLP.csv,0.73333,1.0
+58774792,Roshkrishna Ranjith,run3,Claude short zero-shot prompt,6,8,0.75,0.733333,0002 Roshkrishna Ranjith Team 9/58774792_Pub_0_50000_Priv_1_00000_run3.csv,0.5,1.0
+58774808,Roshkrishna Ranjith,run4,Claude zero-shot with annotation guidelines,6,8,0.75,0.733333,0002 Roshkrishna Ranjith Team 9/58774808_Pub_0_50000_Priv_1_00000_run4.csv,0.5,1.0
+58354955,Chaima Zaghouani,experiment1,TF-IDF logistic regression,6,8,0.75,0.666667,0001 Solo1 Chaima Zaghouani/58354955_Pub_0_73333_Priv_0_42857_Solo1_Chaima_Zaghouani_LogisticRegression.csv,0.73333,0.42857
+58756460,Octavio Clamont,run1,Gemini zero-shot,6,8,0.75,0.666667,0007 OctavioC/58756460_Pub_0_73333_Priv_0_42857_test_predictions (1).csv,0.73333,0.42857
+58639593,Reshu Jain,run2,Paired MiniLM embeddings and five-seed MLP,6,8,0.75,0.666667,0006 Reshu JainTeam Phoenix/58639593_Pub_0_73333_Priv_0_42857_submission_run2.csv,0.73333,0.42857
+58841844,Subas Subedi,run1,TF-IDF logistic regression,6,8,0.75,0.666667,0008 Subas Subedi ImageArtifactC/58841844_Pub_0_73333_Priv_0_42857_submission_run1_tfidf.csv,0.73333,0.42857
+58841883,Subas Subedi,run2,Sentence embeddings and PyTorch MLP,6,8,0.75,0.666667,0008 Subas Subedi ImageArtifactC/58841883_Pub_0_73333_Priv_0_42857_submission_run2_mlp.csv,0.73333,0.42857
+58774823,Roshkrishna Ranjith,run5,Claude few-shot with guidelines,5,8,0.625,0.619048,0002 Roshkrishna Ranjith Team 9/58774823_Pub_0_50000_Priv_0_73333_run5.csv,0.5,0.73333
+host-llm,Jayden Farrell,llm,Phase 2a zero-shot LLM,5,8,0.625,0.6,llm_submission.csv,0.25,1.0
+58774773,Roshkrishna Ranjith,run2,Paired MiniLM comparison features and MLP,5,8,0.625,0.563636,0002 Roshkrishna Ranjith Team 9/58774773_Pub_0_50000_Priv_0_42857_run2.csv,0.5,0.42857
+58639646,Reshu Jain,run3,Five coverage features and logistic regression,4,8,0.5,0.5,0006 Reshu JainTeam Phoenix/58639646_Pub_0_73333_Priv_0_20000_submission_run3.csv,0.73333,0.2
+58804239,Vishnu Kommanaboina,run1,Engineered coverage logistic regression,4,8,0.5,0.5,0009 Vishnu Kommanaboina/58804239_Pub_0_73333_Priv_0_20000_run1.csv,0.73333,0.2
+58490247,Bradley Moore,DTR-T,Frozen BERT neural classifier variant 1,5,8,0.625,0.384615,0005 Bradley Moore/58490247_Pub_0_33333_Priv_0_42857_submission_dtr_t1.csv,0.33333,0.42857
+58490253,Bradley Moore,DTR-T2,Frozen BERT neural classifier variant 2,5,8,0.625,0.384615,0005 Bradley Moore/58490253_Pub_0_33333_Priv_0_42857_submission_dtr_t2.csv,0.33333,0.42857
+58490261,Bradley Moore,DTR-T3,Frozen BERT neural classifier variant 3,5,8,0.625,0.384615,0005 Bradley Moore/58490261_Pub_0_33333_Priv_0_42857_submission_dtr_t3.csv,0.33333,0.42857
+58334356,Daud Jan,run1,Balanced TF-IDF logistic regression,5,8,0.625,0.384615,0004 Daud Jan/58334356_Pub_0_33333_Priv_0_42857_reply_coverage_run1.csv,0.33333,0.42857
+host-dummy,Jayden Farrell,dummy,Majority class,5,8,0.625,0.384615,dummy_baseline_submission.csv,0.33333,0.42857
+host-trained,Jayden Farrell,trained,TF-IDF logistic regression,5,8,0.625,0.384615,trained_baseline_submission.csv,0.33333,0.42857
+58843839,Khurram Shafique,run1,TF-IDF logistic regression,5,8,0.625,0.384615,0003 Khurram Shafique Blue Cart/58843839_Pub_0_33333_Priv_0_42857_run1_tfidf_lr.csv,0.33333,0.42857
+58639573,Reshu Jain,run1,TF-IDF logistic regression,5,8,0.625,0.384615,0006 Reshu JainTeam Phoenix/58639573_Pub_0_33333_Priv_0_42857_submission_run1.csv,0.33333,0.42857
+58774666,Roshkrishna Ranjith,run1,TF-IDF logistic regression,5,8,0.625,0.384615,0002 Roshkrishna Ranjith Team 9/58774666_Pub_0_33333_Priv_0_42857_run1.csv,0.33333,0.42857
+58804286,Vishnu Kommanaboina,run3,Reply-only TF-IDF logistic regression,5,8,0.625,0.384615,0009 Vishnu Kommanaboina/58804286_Pub_0_33333_Priv_0_42857_run3.csv,0.33333,0.42857
+58804267,Vishnu Kommanaboina,run2,Engineered coverage random forest,3,8,0.375,0.365079,0009 Vishnu Kommanaboina/58804267_Pub_0_50000_Priv_0_20000_run2.csv,0.5,0.2
+58639667,Reshu Jain,run4,gpt-oss-120b direct zero-shot prompt,3,8,0.375,0.272727,0006 Reshu JainTeam Phoenix/58639667_Pub_0_33333_Priv_0_20000_submission_run4.csv,0.33333,0.2

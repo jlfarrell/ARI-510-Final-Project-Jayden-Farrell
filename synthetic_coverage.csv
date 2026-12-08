@@ -1,0 +1,121 @@
+question_id,split,topic,title,question,reply_id,reply,label
+Q01,train,cabinet hardware,Drawer pulls,"How do I measure for a pull, and what number do I compare on the package?",1,Measure between screw centers and match the listed center-to-center spacing.,1
+Q01,train,cabinet hardware,Drawer pulls,"How do I measure for a pull, and what number do I compare on the package?",2,Take the old handle off and measure between the centers of its two screw holes.,0
+Q01,train,cabinet hardware,Drawer pulls,"How do I measure for a pull, and what number do I compare on the package?",3,Match the package's hole spacing to the distance between the middle of one hole and the middle of the other.,1
+Q02,train,cabinet hardware,Hinge photos,What photo would show which hinge I have?,1,Take a photo of the cabinet door open so the hinge is visible somewhere in the picture.,0
+Q02,train,cabinet hardware,Hinge photos,What photo would show which hinge I have?,2,Open the door and photograph the hinge face straight on.,1
+Q02,train,cabinet hardware,Hinge photos,What photo would show which hinge I have?,3,A close-up of the open hinge showing the stamp and screw pattern.,1
+Q03,train,cabinet hardware,Shelf pins,What should I measure on a shelf pin? How could I keep from losing the sample?,1,A zip bag with the cabinet name written on it ought to keep the sample together with the right shelf.,0
+Q03,train,cabinet hardware,Shelf pins,What should I measure on a shelf pin? How could I keep from losing the sample?,2,Measure the shaft diameter. Tape the sample inside a labeled envelope.,1
+Q03,train,cabinet hardware,Shelf pins,What should I measure on a shelf pin? How could I keep from losing the sample?,3,Measure the metal shaft that slips into the hole. The flat part that supports the shelf is much wider.,0
+Q04,train,cabinet hardware,Drawer liner,I want a removable drawer liner. Which kind should I get and how do I size it?,1,Get nonadhesive liner and trace the drawer bottom to cut it to size.,1
+Q04,train,cabinet hardware,Drawer liner,I want a removable drawer liner. Which kind should I get and how do I size it?,2,Buy a roll of nonadhesive liner. I like the kind that lies flat even when the drawer is empty.,0
+Q04,train,cabinet hardware,Drawer liner,I want a removable drawer liner. Which kind should I get and how do I size it?,3,Measure the inside of the drawer and cut the liner just inside those marks.,0
+Q05,train,painting,Paint sample,Where should I put the color sample to compare it in daylight?,1,"Put it on a wall, somewhere you can walk back and see it properly.",0
+Q05,train,painting,Paint sample,Where should I put the color sample to compare it in daylight?,2,Tape a painted card on the actual wall beside the window.,1
+Q05,train,painting,Paint sample,Where should I put the color sample to compare it in daylight?,3,"Put it on the wall you want to paint, near the daylight it normally receives.",1
+Q06,train,painting,Brush storage,How do I label my brushes and where can I keep the labels so they stay legible?,1,Tie a plastic tag through the hole at the end of the handle where it stays clean.,0
+Q06,train,painting,Brush storage,How do I label my brushes and where can I keep the labels so they stay legible?,2,Write the paint type on a tag and tie it near the dry end of the handle.,1
+Q06,train,painting,Brush storage,How do I label my brushes and where can I keep the labels so they stay legible?,3,I label mine with the paint type. I keep separate brushes for trim paint and for wall paint.,0
+Q07,train,painting,Touch-up paint,What details should I write on the can so I can identify the color and the room later?,1,Write the color code and room name on the lid.,1
+Q07,train,painting,Touch-up paint,What details should I write on the can so I can identify the color and the room later?,2,Copy the exact tint formula from the little sticker before it peels off.,0
+Q07,train,painting,Touch-up paint,What details should I write on the can so I can identify the color and the room later?,3,I use a strip of tape marked with the room and the manufacturer's color number.,1
+Q08,train,painting,Roller trays,"Which tray fits this roller, and what should I do with the leftover clean liners?",1,Compare the width of the roller sleeve against the flat part of the tray. A roller that just barely fits will bump the sides.,0
+Q08,train,painting,Roller trays,"Which tray fits this roller, and what should I do with the leftover clean liners?",2,Nest the unused liners together on the shelf.,0
+Q08,train,painting,Roller trays,"Which tray fits this roller, and what should I do with the leftover clean liners?",3,Choose a tray wider than the roller and stack the unused liners inside it.,1
+Q09,train,flooring,Floor sample,What should I bring to compare a new floor with my existing baseboard?,1,Take a short section with the existing trim finish on it.,1
+Q09,train,flooring,Floor sample,What should I bring to compare a new floor with my existing baseboard?,2,Bring a spare piece of the baseboard or a finished offcut.,1
+Q09,train,flooring,Floor sample,What should I bring to compare a new floor with my existing baseboard?,3,Bring a photo of the floor color you want; that gives the staff one side of the comparison.,0
+Q10,train,flooring,Floor boxes,Where can I find the lot number and what should I compare before opening the boxes?,1,Read the end label and compare the lot codes across every box.,1
+Q10,train,flooring,Floor boxes,Where can I find the lot number and what should I compare before opening the boxes?,2,Look at the printed label on the short end; it usually has several codes together.,0
+Q10,train,flooring,Floor boxes,Where can I find the lot number and what should I compare before opening the boxes?,3,Make sure all boxes have the same lot code.,0
+Q11,train,flooring,Rug sizing,"How do I mark a proposed rug size, and how can I see whether the door clears it?",1,"Use painter's tape to mark all four edges, stepping back to see how much floor is visible on each side.",0
+Q11,train,flooring,Rug sizing,"How do I mark a proposed rug size, and how can I see whether the door clears it?",2,Try the door over an offcut stacked on the actual pad.,0
+Q11,train,flooring,Rug sizing,"How do I mark a proposed rug size, and how can I see whether the door clears it?",3,Tape out its outline and swing the door over a sample of the rug and pad.,1
+Q12,train,flooring,Plank layout,Which direction do I measure for the length of one flooring plank?,1,Run the tape lengthwise down the board.,1
+Q12,train,flooring,Plank layout,Which direction do I measure for the length of one flooring plank?,2,Measure from one short end to the other along the long edge.,1
+Q12,train,flooring,Plank layout,Which direction do I measure for the length of one flooring plank?,3,Use a tape and start at one end of the plank.,0
+Q13,train,window treatments,Curtain width,For curtain width should I measure the rod or just the window glass?,1,Measure the usable span of the rod.,1
+Q13,train,window treatments,Curtain width,For curtain width should I measure the rod or just the window glass?,2,"I measure across the opening first, but there are other measurements to consider when the rod extends past it.",0
+Q13,train,window treatments,Curtain width,For curtain width should I measure the rod or just the window glass?,3,Use the part of the rod that the panels actually cover.,1
+Q14,train,window treatments,Blind order,Which recess measurement do I give the seller and do I subtract clearance myself?,1,"I always check the seller's inside-mount measuring diagram, because companies can ask for widths in different places.",0
+Q14,train,window treatments,Blind order,Which recess measurement do I give the seller and do I subtract clearance myself?,2,Only subtract clearance yourself if the order form specifically asks you to.,0
+Q14,train,window treatments,Blind order,Which recess measurement do I give the seller and do I subtract clearance myself?,3,Give the measurements requested on their inside-mount form and let the seller apply its stated deductions.,1
+Q15,train,window treatments,Curtain hem,How can I mark the hem while the curtains hang and keep both panels even?,1,Use the same height mark for both panels.,0
+Q15,train,window treatments,Curtain hem,How can I mark the hem while the curtains hang and keep both panels even?,2,Pin the hem in place and measure both drops from the same reference line.,1
+Q15,train,window treatments,Curtain hem,How can I mark the hem while the curtains hang and keep both panels even?,3,I fold the extra cloth under and pin it every few inches while it is still hanging.,0
+Q16,train,window treatments,Screen storage,What can I write on removable labels to match screens to their windows next spring?,1,Put the same room and window number on the screen and its frame.,1
+Q16,train,window treatments,Screen storage,What can I write on removable labels to match screens to their windows next spring?,2,"Write the room on each screen. Four of mine go in the same room, though.",0
+Q16,train,window treatments,Screen storage,What can I write on removable labels to match screens to their windows next spring?,3,Number each window and give its matching screen that number.,1
+Q17,train,tile,Tile layout,What can I use to represent grout joints during a dry layout?,1,I leave little gaps between the loose tiles as I lay them out.,0
+Q17,train,tile,Tile layout,What can I use to represent grout joints during a dry layout?,2,Use spacers the width of your planned joints.,1
+Q17,train,tile,Tile layout,What can I use to represent grout joints during a dry layout?,3,Place tile spacers between the loose tiles.,1
+Q18,train,tile,Tile count,How do I estimate tile count and what do I do about broken pieces in the box?,1,Open the carton and count only intact pieces toward your usable stock.,0
+Q18,train,tile,Tile count,How do I estimate tile count and what do I do about broken pieces in the box?,2,"Divide the area by coverage per tile, round up, and set broken tiles aside when counting usable pieces.",1
+Q18,train,tile,Tile count,How do I estimate tile count and what do I do about broken pieces in the box?,3,Divide your surface area by the area covered by one tile and round up.,0
+Q19,train,tile,Tile sample,How can I compare two tile finishes and label each sample without marking its face?,1,View them side by side in the room and write the names on tape on their backs.,1
+Q19,train,tile,Tile sample,How can I compare two tile finishes and label each sample without marking its face?,2,Put both in the room under your usual lights. Tilt each one to see how the gloss changes with the angle.,0
+Q19,train,tile,Tile sample,How can I compare two tile finishes and label each sample without marking its face?,3,Stick a named label on the unfinished back.,0
+Q20,train,tile,Grout color,Where should I compare the grout swatch against my tile?,1,Compare it under the lights in the room where you plan to tile.,0
+Q20,train,tile,Grout color,Where should I compare the grout swatch against my tile?,2,Lay the sample in the gap between two of your actual tiles.,1
+Q20,train,tile,Grout color,Where should I compare the grout swatch against my tile?,3,Hold it right beside the tile in the room where it will be installed.,1
+Q21,train,storage,Moving boxes,What can I write on a moving box so someone knows the destination and what is inside?,1,List the items in thick marker on the side of the carton.,0
+Q21,train,storage,Moving boxes,What can I write on a moving box so someone knows the destination and what is inside?,2,Write the destination room and a short list of contents.,1
+Q21,train,storage,Moving boxes,What can I write on a moving box so someone knows the destination and what is inside?,3,I mark the room on two sides in large letters so a helper can read it even when the boxes are stacked.,0
+Q22,train,storage,Bin inventory,How do I identify the right bin without opening it?,1,Tape a contents list to the outside.,1
+Q22,train,storage,Bin inventory,How do I identify the right bin without opening it?,2,Number the bins. I have eight identical ones in the closet.,0
+Q22,train,storage,Bin inventory,How do I identify the right bin without opening it?,3,Give each bin a number linked to an inventory list.,1
+Q23,train,storage,Spare parts,How should I group hardware from different rooms and record where it came from?,1,Keep parts from each room together in a separate bag.,0
+Q23,train,storage,Spare parts,How should I group hardware from different rooms and record where it came from?,2,I write the original room name on a label while I still remember it.,0
+Q23,train,storage,Spare parts,How should I group hardware from different rooms and record where it came from?,3,Bag each room separately and mark the room name on the bag.,1
+Q24,train,storage,Shelf labels,Where should labels go on opaque pantry bins for easy reading from the doorway?,1,Face the labels toward the entrance.,1
+Q24,train,storage,Shelf labels,Where should labels go on opaque pantry bins for easy reading from the doorway?,2,"On the sides facing the doorway, near eye level where possible.",1
+Q24,train,storage,Shelf labels,Where should labels go on opaque pantry bins for easy reading from the doorway?,3,"Put them on a vertical side rather than the lid, especially if you stack the bins.",0
+Q25,validation,wallpaper,Wallpaper repeat,Where is the pattern repeat listed and how do I compare two rolls before ordering?,1,Read the roll label and compare the repeat measurements on the two labels.,1
+Q25,validation,wallpaper,Wallpaper repeat,Where is the pattern repeat listed and how do I compare two rolls before ordering?,2,Look on the product label for the repeat distance. It is often printed beside the match type.,0
+Q25,validation,wallpaper,Wallpaper repeat,Where is the pattern repeat listed and how do I compare two rolls before ordering?,3,Check that both rolls show the same repeat measurement.,0
+Q26,validation,wallpaper,Wallpaper sample,How can I check the paper color in my own room?,1,Get a sample of the exact paper you are considering.,0
+Q26,validation,wallpaper,Wallpaper sample,How can I check the paper color in my own room?,2,Bring a swatch home and view it against your wall.,1
+Q26,validation,wallpaper,Wallpaper sample,How can I check the paper color in my own room?,3,Pin up a sample and look at it under the lights you normally use.,1
+Q27,validation,wallpaper,Border alignment,Where should I mark the first strip and how do I see if that line is straight?,1,Hold a level against your line and check the bubble.,0
+Q27,validation,wallpaper,Border alignment,Where should I mark the first strip and how do I see if that line is straight?,2,Mark its starting edge on the wall and check it with a level.,1
+Q27,validation,wallpaper,Border alignment,Where should I mark the first strip and how do I see if that line is straight?,3,Pencil a light line where the first edge should start. I use a pencil that can be erased easily afterward.,0
+Q28,validation,wallpaper,Pattern photos,Which photo should I take so a shop can see the scale of my wallpaper pattern?,1,Photograph one full repeat with a ruler beside it.,1
+Q28,validation,wallpaper,Pattern photos,Which photo should I take so a shop can see the scale of my wallpaper pattern?,2,Get a sharp photo of a full repeat rather than cropping one of the flowers.,0
+Q28,validation,wallpaper,Pattern photos,Which photo should I take so a shop can see the scale of my wallpaper pattern?,3,Put a tape measure in the frame alongside the design.,1
+Q29,validation,furniture,Desk footprint,How can I try a desk footprint and check whether my chair can still pull out?,1,"I tape out the corners of the desk first, then connect them so the rectangle is easy to see from the doorway.",0
+Q29,validation,furniture,Desk footprint,How can I try a desk footprint and check whether my chair can still pull out?,2,Sit in your chair and try pulling it back through the space behind the proposed desk.,0
+Q29,validation,furniture,Desk footprint,How can I try a desk footprint and check whether my chair can still pull out?,3,Tape the outline on the floor and pull the chair back from that outline as if getting up.,1
+Q30,validation,furniture,Table leaf,What dimension tells me how much longer my table gets with the leaf in?,1,Subtract the closed table length from its extended length.,1
+Q30,validation,furniture,Table leaf,What dimension tells me how much longer my table gets with the leaf in?,2,Measure the leaf along the direction the two table halves slide apart.,1
+Q30,validation,furniture,Table leaf,What dimension tells me how much longer my table gets with the leaf in?,3,Measure the leaf itself with a tape.,0
+Q31,validation,furniture,Sofa delivery,"Which doorway dimension should I check first, and how can I record a tight turn for the delivery team?",1,Measure the clear opening width and sketch the turn with its clearances.,1
+Q31,validation,furniture,Sofa delivery,"Which doorway dimension should I check first, and how can I record a tight turn for the delivery team?",2,"Check the clear width with the door in its normal open position, since the slab can eat into the opening.",0
+Q31,validation,furniture,Sofa delivery,"Which doorway dimension should I check first, and how can I record a tight turn for the delivery team?",3,Send a dimensioned sketch of the corner to the crew.,0
+Q32,validation,furniture,Desk cable tray,Where do I measure clearance for a tray that goes under my desk?,1,Measure under the desk near the mounting spot.,0
+Q32,validation,furniture,Desk cable tray,Where do I measure clearance for a tray that goes under my desk?,2,Measure the free vertical space directly below the mounting spot.,1
+Q32,validation,furniture,Desk cable tray,Where do I measure clearance for a tray that goes under my desk?,3,Measure from the underside of the desktop to the nearest obstruction below it.,1
+Q33,test,gardening,Plant tags,How do I identify two similar seedlings and keep track of when each was planted?,1,Write down the sowing date as soon as you fill each pot.,0
+Q33,test,gardening,Plant tags,How do I identify two similar seedlings and keep track of when each was planted?,2,Put a tag with the variety and planting date in each pot.,1
+Q33,test,gardening,Plant tags,How do I identify two similar seedlings and keep track of when each was planted?,3,Label the pots with the variety names right away; once the first leaves open these two look very similar.,0
+Q34,test,gardening,Planter saucer,Which part of the pot should I measure for a saucer that will fit its base?,1,Measure across the widest part of the base that must sit inside the saucer.,1
+Q34,test,gardening,Planter saucer,Which part of the pot should I measure for a saucer that will fit its base?,2,Measure the pot with your tape going straight across the middle.,0
+Q34,test,gardening,Planter saucer,Which part of the pot should I measure for a saucer that will fit its base?,3,Use the outside diameter at the bottom of the pot.,1
+Q35,test,gardening,Seed packets,How should I sort leftover packets and record how old they are?,1,I sort mine into dividers by plant variety. That makes it easier to find them when ordering for spring.,0
+Q35,test,gardening,Seed packets,How should I sort leftover packets and record how old they are?,2,Put the purchase year on the front in pencil.,0
+Q35,test,gardening,Seed packets,How should I sort leftover packets and record how old they are?,3,Group them by variety and write the purchase year on each packet.,1
+Q36,test,gardening,Garden sketch,What should I include in a sketch so I can tell which way the bed faces?,1,Label the compass directions beside the bed.,1
+Q36,test,gardening,Garden sketch,What should I include in a sketch so I can tell which way the bed faces?,2,Draw a north arrow on the plan.,1
+Q36,test,gardening,Garden sketch,What should I include in a sketch so I can tell which way the bed faces?,3,Mark the path beside the bed so you can recognize the layout.,0
+Q37,test,home records,Photo albums,How should I identify the room in each renovation photo and preserve the order of the photos?,1,Include the room in each filename and add a sortable date or sequence number.,1
+Q37,test,home records,Photo albums,How should I identify the room in each renovation photo and preserve the order of the photos?,2,I add the room name to the file before I copy it to my renovation folder.,0
+Q37,test,home records,Photo albums,How should I identify the room in each renovation photo and preserve the order of the photos?,3,Prefix each photo with a zero-padded sequence number.,0
+Q38,test,home records,Receipt scan,Which side of a receipt should I scan if the return conditions are printed on the back?,1,Scan the back so the shop conditions are legible.,0
+Q38,test,home records,Receipt scan,Which side of a receipt should I scan if the return conditions are printed on the back?,2,Capture the front and the reverse in the same file.,1
+Q38,test,home records,Receipt scan,Which side of a receipt should I scan if the return conditions are printed on the back?,3,Scan both sides so the purchase details and conditions stay together.,1
+Q39,test,home records,Finish records,Where do I record my cabinet stain formula and how do I link it to the right sample board?,1,Mark the board with the same identifier as the corresponding record.,0
+Q39,test,home records,Finish records,Where do I record my cabinet stain formula and how do I link it to the right sample board?,2,Copy it into your finish log and give the log entry and sample the same ID.,1
+Q39,test,home records,Finish records,Where do I record my cabinet stain formula and how do I link it to the right sample board?,3,Photograph the formula and add it to the finish log. Make sure the whole sticker is readable.,0
+Q40,test,home records,Warranty binder,How can I retrieve an appliance warranty by model number?,1,Index the warranty under the appliance's model number.,1
+Q40,test,home records,Warranty binder,How can I retrieve an appliance warranty by model number?,2,Keep the model number in your appliance records.,0
+Q40,test,home records,Warranty binder,How can I retrieve an appliance warranty by model number?,3,Name the scanned warranty file with the model number.,1

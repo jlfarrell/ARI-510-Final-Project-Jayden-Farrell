@@ -1,0 +1,1 @@
+Original project code and fitted scoring weights: copyright 2026 Jayden Farrell. Provided for running and reviewing this course submission. Other rights reserved. Stack Exchange data terms and credits are in data/LICENSE.md and data/ATTRIBUTION.md. MiniLM is separately licensed under Apache 2.0. Third-party packages retain their respective licenses.
